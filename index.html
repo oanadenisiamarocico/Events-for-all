@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <body>
+        <title>Events for all</title>
+        <meta charset="UTF-8"/>
+        <link rel="stylesheet" href="styles.css" />
+    </body>
+    <head>
+        <header>
+            <h1>Events for all</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact</a>
+                <a href="register.html">Register</a>
+                <a href="login.html">Login</a>
+                <a href="profile.html">Profile</a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="event" data-event="Art Workshop">
+            <img src="images/workshop.jpg" alt="Art Workshop" />
+            <h2>Art Workshop</h2>
+            <p>Join us for a creative afternoon of painting and sculpting.</p>
+            <button onclick="addToFavourites(this)">Add to Favourites</button>
+            <div class="comments">
+                <h3>Comments</h3>
+                <textarea placeholder="Leave a comment"></textarea>
+                <button onclick="addComment(this)">Post</button>
+                <ul></ul>
+            </div>
+        </section>
+
+                <section class="event" data-event="Music Festival">
+            <img src="images/festival.jpg" alt="Music Festival" />
+            <h2>Music Festival</h2>
+            <p>Experience live performances from local and international artists.</p>
+            <button onclick="addToFavourites(this)">Add to Favourites</button>
+            <div class="comments">
+                <h3>Comments</h3>
+                <textarea placeholder="Leave a comment"></textarea>
+                <button onclick="addComment(this)">Post</button>
+                <ul></ul>
+            </div>
+        </section>
+
+                <section class="event" data-event="Book Fair">
+            <img src="images/bookfair.jpg" alt="Book Fair" />
+            <h2>Book Fair</h2>
+            <p>Discover new reads and meet your favourites authors.</p>
+            <button onclick="addToFavourites(this)">Add to Favourites</button>
+            <div class="comments">
+                <h3>Comments</h3>
+                <textarea placeholder="Leave a comment"></textarea>
+                <button onclick="addComment(this)">Post</button>
+                <ul></ul>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    </head>
+</html>

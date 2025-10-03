@@ -1,0 +1,123 @@
+body{
+    font-family: "Seagoe UI", sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #f0f4ff, #e0f7fa);
+    color: black;
+}
+
+header {
+    background: #3f51b5;
+    color: white;
+    padding: 1em;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav a{
+    margin: 0 10px;
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 2em;
+    max-width: 900px;
+    margin: auto;
+}
+
+.event {
+    background: white;
+    padding: 1em;
+    margin-bottom: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px black;
+    overflow: hidden;
+}
+
+.event img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1em;
+}
+
+.comments textarea { 
+    width: 100%;
+    height: 60px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 0.5em;
+}
+
+.comments button{
+    margin-top: 5px;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.comments ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.comments ul li {
+    background: #f1f1f1;
+    padding: 0.5em;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+button {
+    border-radius: 25px;
+    padding: 0.6em 1.2em;
+    border: none;
+    background-color: #3f51b5;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+button:hover { 
+    background-color: #3f51b5;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    margin: 3em auto;
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px black;
+}
+
+#favourites-list li{
+    margin-bottom: 1em;
+    padding: 0.5en;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#favourites-list button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 0.3em 0.8em;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
